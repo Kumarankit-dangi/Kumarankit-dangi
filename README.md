@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ankit+Kumar+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%9A%80; Python+%7C+Django+%7C+React+%7C+JavaScript" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ankit+Kumar+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%9A%80;Python+%7C+Django+%7C+React+%7C+JavaScript" alt="Typing SVG" />
 </p>
 
 ### 🚀 Full-Stack Developer | Python | Django | React | JavaScript
