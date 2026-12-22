@@ -1,122 +1,108 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ankit+Kumar+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%9A%80;Python+%7C+Django+%7C+React+%7C+JavaScript" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2600&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Ankit+Kumar+%F0%9F%91%8B;Python+Backend+Developer+%F0%9F%90%8D;Building+REST+APIs+and+Backend+Systems" alt="Ankit Kumar - Python Backend Developer" />
 </p>
 
-### 🚀 Full-Stack Developer | Python | Django | React | JavaScript
+# Ankit Kumar — Python Backend Developer 🐍
 
-I build responsive web applications, practical digital solutions, and AI-powered automation workflows.
+Computer Science and Engineering student graduating in **2027**, focused on Python programming, backend development, REST APIs, and database management.
 
-💻 Full-Stack Web Development  
-🐍 Python & Django   
-🤖 Generative AI & AI Automation  
-🧠 DSA with Python  
-🗄️ SQL & MySQL  
+I enjoy building backend applications, solving programming problems, and developing reliable systems.
 
----
+## 🎓 Education
 
-## 🛠️ Tech Stack
+**B.Tech — Computer Science and Engineering**
 
-### 💻 Languages
+- Meghnad Saha Institute of Technology
+- MAKAUT
+- Expected Graduation: 2027
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## 🛠️ Technical Skills
 
-### 🌐 Frontend
+**Programming:** Python, SQL
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+**Python Development:** Core Python, OOP, Data Structures, Exception Handling, File Handling
 
-### ⚙️ Backend & Database
+**Backend Frameworks:** Django, Django REST Framework
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Backend Concepts:** REST APIs, CRUD Operations, Authentication, MVT Architecture
 
-### 🤖 AI & Tools
+**Databases:** MySQL, MongoDB
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge)
-![AI Automation](https://img.shields.io/badge/AI_Automation-FF6F00?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**API Testing:** Postman, HTTP Methods, Status Codes
 
----
+**Tools:** Git, GitHub, VS Code
+
+## 💼 Experience
+
+### Infotact Solutions — Software Developer Intern
+
+- Contributed to the LedgerGuard billing and invoice management project.
+- Worked on Update and Delete Invoice REST API functionality.
+- Worked with request validation and tenant isolation.
+- Handled MongoDB invoice and transaction data.
+- Tested API endpoints using Postman and collaborated through GitHub branches.
+
+### CodeAlpha — Software Development Intern
+
+- Worked on ConnectSphere, a social media platform.
+- Contributed to application integration and debugging.
+- Gained practical experience with development workflows and deployment.
 
 ## 🚀 Featured Projects
 
-🔹 **[ChhathSong](https://github.com/Kumarankit-dangi/chhatsong-website)**  
-Chhath Puja music and devotional content platform.
+### LedgerGuard — Dynamic Multi-Tenant Billing & Invoice Management System
 
-🔹 **[Gaya Sahayak](https://github.com/Kumarankit-dangi/gaya-sahayak)**  
-Digital pilgrimage assistance platform for visitors to Gaya.
+A billing platform focused on multi-tenant invoice and transaction management.
 
-🔹 **Smart Village / Gram Sahayak** — Project in development
-🔹 **Resume Builder** — Project in development
+- **Repository:** [LedgerGuard](https://github.com/nikhil-nishad-source/LedgerGuard-Infotact)
+- **Live Demo:** [Open Project](https://ledger-guard-infotact.vercel.app/)
 
-🔹 **[Salon QR Booking Platform](https://github.com/Kumarankit-dangi/premium-salon-qr-booking)**  
-QR-based salon service and booking platform.
+### ConnectSphere — Social Media Platform
 
+A social media platform project.
 
+- **Live Demo:** [Open Project](https://connectsphere-social-media-platform.onrender.com/)
 
----
+## 🎓 Certifications
 
-## 📚 Currently Learning
+- Python Using AI Workshop (2025)
+- Google Cloud Computing Fundamentals
+- Google Cloud Essentials
+- Introduction to Generative AI
 
-- Advanced Python
-- Data Structures & Algorithms with Python
-- Full-Stack Development
-- System Design
-- Generative AI
-- AI Automation
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kumarankit-dangi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kumarankit-dangi&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Kumarankit-dangi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kumarankit-dangi&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
 </p>
-
----
 
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kumarankit-dangi&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Kumarankit-dangi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
----
-
-## 📈 Contribution Activity
+## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kumarankit-dangi&theme=tokyo-night&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kumarankit-dangi&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph" />
 </p>
-
----
 
 ## 🤝 Let's Connect
 
 <p align="center">
-
-<a href="https://github.com/Kumarankit-dangi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://ankit-kumar-portfolio-beige.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/Kumarankit-dangi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/ankit-kumar-93679a30b">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://ankit-kumar-portfolio-beige.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
----
-
 <p align="center">
-⭐ Thanks for visiting my profile!
+  Open to Python Backend Development opportunities and collaboration.
 </p>
