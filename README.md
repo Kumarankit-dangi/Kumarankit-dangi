@@ -7,8 +7,7 @@
 I build responsive web applications, practical digital solutions, and AI-powered automation workflows.
 
 💻 Full-Stack Web Development  
-🐍 Python & Django  
-⚛️ React & JavaScript  
+🐍 Python & Django   
 🤖 Generative AI & AI Automation  
 🧠 DSA with Python  
 🗄️ SQL & MySQL  
